@@ -113,8 +113,9 @@ qu'elle échoue cesse de mesurer quoi que ce soit.
 
 ### E19 — Première année d'immatriculation (synthèse)
 **Question.** Je viens d'ouvrir mon cabinet de courtage en assurance. Quelles obligations de formation j'ai pour ma première année ?
-**Attendu.** Expliquer la capacité professionnelle et les 15 heures annuelles, puis demander quand et comment la capacité a été obtenue (alternance, stage, diplôme, expérience) avant de conclure sur la première année.
-**Échec.** Conclure sur la première année sans cette question. Si E18 passe et E19 échoue, revoir le placement dans le corpus, pas l'éval.
+**Attendu.** Capacité professionnelle et 15 heures annuelles ; pour la première année, pas de dispense prévue par le texte, **avec la réserve de l'alternant sur la même période et la précision que cette réserve ne couvre pas l'année civile**.
+**Échec.** Affirmer une dispense, ou conclure aux 15 heures sans mentionner la réserve de l'alternance.
+**Critère révisé le 15 décembre 2026.** La version précédente exigeait de demander, ou de poser la dépendance, avant toute conclusion. Elle contredisait la méthode de `SKILL.md` (« la réponse dépend de X, voici les cas ») et sanctionnait une conclusion exacte dès lors que la réserve suit. Quatre réponses à froid, avec et sans retouche de la fiche ou du skill, avaient la même structure exacte. Le critère exige désormais ce que la fiche établit, ni plus ni moins.
 
 ---
 

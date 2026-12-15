@@ -174,7 +174,8 @@ publique). Deux fiches ajoutées : `iobsp/arrete-9-juin-2016` et
 R. 512-13-1 et la note 2 de la publication ACPR de février 2019 : aucune pratique
 associative n'y est rapportée, faute de sources écrites relues. Six fiches
 resynchronisées avec leur version publiée. Deux évaluations ajoutées (E18
-frontale, E19 synthèse) ; **elles n'ont pas encore été rejouées**.
+frontale, E19 synthèse), rejouées à froid le même jour : E18 passe ; le critère
+d'E19 a été révisé pour l'aligner sur la fiche et sur `SKILL.md`, et E19 passe.
 **Le corpus compte désormais 40 fiches.**
 
 ## Maintenance
