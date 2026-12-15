@@ -9,7 +9,7 @@ derniere_verification: 2026-09-08
 
 ## Réponse courte
 
-**Les deux obligations sont distinctes et doivent chacune être satisfaite** : 15 h/an côté DDA (R. 512-13-1, I C. assurances) et, côté IOBSP, 7 h/an pour le crédit immobilier ou une durée suffisante pour le reste (R. 519-11-3 CMF).
+**Vous devez satisfaire deux obligations distinctes : 15 heures par an pour l'assurance et, pour le crédit immobilier, 7 heures par an qui comptent au titre de l'obligation IOBSP générale.** Plus précisément, **les deux obligations sont distinctes et doivent chacune être satisfaite** : 15 h/an côté DDA (R. 512-13-1, I C. assurances) et, côté IOBSP, 7 h/an pour le crédit immobilier (D. 314-25 du Code de la consommation et article 2 de l'arrêté du 9 juin 2016 modifié) ou une durée suffisante pour le reste (R. 519-11-3 CMF).
 
 Mais **le double emploi d'une même action de formation n'est pas interdit par principe**. R. 512-13-1, II prévoit expressément que la liste des formations produite au titre de la DDA inclut celles « réalisées en application d'autres obligations réglementaires ». La condition : l'éligibilité du contenu vérifiée dans **chaque régime pris séparément**.
 
@@ -27,6 +27,10 @@ Mais **le double emploi d'une même action de formation n'est pas interdit par p
 
 **Justificatifs séparés.** Deux régimes = deux dossiers de preuve. La même attestation peut figurer dans les deux, mais chacun doit être complet pour son contrôleur (association agréée, ACPR).
 
+## Dois-je faire 22 heures ?
+
+Pas forcément. Une même formation peut être prise en compte au titre des deux obligations si elle répond aux exigences de chacun des deux régimes. Si vous relevez d'une association professionnelle agréée, demandez-lui de confirmer la prise en compte de cette formation.
+
 ## Ce que ça ne couvre pas
 
 - **La capacité professionnelle d'accès**, où les deux registres ont chacun leur règle de cumul interne (R. 512-13 C. assurances ; R. 519-13 CMF), sans passerelle entre eux.
@@ -43,7 +47,7 @@ Le sujet est le plus mal traité du secteur, dans les deux sens. Certains additi
 |---|---|---|
 | Obligation | Obligation DDA : 15 h/an | R. 512-13-1, I C. assurances |
 | Obligation | Liste incluant les formations d'autres obligations réglementaires | R. 512-13-1, II C. assurances |
-| Obligation | Obligation IOBSP : durée suffisante / 7 h crédit immobilier | R. 519-11-3 CMF ; L. 314-24 C. consommation |
+| Obligation | Obligation IOBSP : durée suffisante / 7 h crédit immobilier | R. 519-11-3 CMF ; D. 314-25 C. consommation ; art. 2 de l'arrêté du 9 juin 2016 modifié |
 | Obligation | Imputation interne IOBSP (crédit immobilier → obligation générale) | R. 519-11-3, II CMF |
 | Obligation | Mécanisme certification catégorie A (propre DDA) | R. 512-13-1, III C. assurances |
 | Interprétation | Double comptage d'une même action éligible dans les deux régimes | Lecture combinée de R. 512-13-1, II — à confirmer par l'association agréée |

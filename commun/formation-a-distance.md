@@ -2,20 +2,22 @@
 canonical: https://dcidda.fr/ressources/formation-a-distance
 question: "Peut-on valider ses heures de formation continue entièrement à distance ?"
 statut: IAS, IOBSP
-derniere_verification: 2026-11-24
+derniere_verification: 2026-12-01
 ---
 
 # Formation à distance : ce que le texte autorise
 
 ## Réponse courte
 
-**Oui, la formation continue DDA de quinze heures par an peut être intégralement suivie à distance : l'article R. 512-13-1, II du Code des assurances prévoit expressément que la formation peut être dispensée en présentiel ou à distance, en une ou plusieurs séquences.** Plus précisément, **oui pour la DDA, explicitement.** L'article R. 512-13-1, II du Code des assurances prévoit que la formation ou le développement professionnels continus peuvent être dispensés en présentiel **ou à distance**, et organisés en une ou plusieurs séquences, consécutives ou non.
+**Oui. Les 15 heures de formation continue DDA peuvent être suivies entièrement à distance : l'article R. 512-13-1, II du Code des assurances prévoit qu'elles peuvent être dispensées « en présentiel ou à distance, organisées en une ou plusieurs séquences, consécutives ou non ». Aucune part de présentiel n'est exigée.**
+
+## Faut-il faire une partie en présentiel ?
+
+Non. Le texte place le présentiel et la distance au même rang, et autorise des séquences non consécutives : les 15 heures peuvent être réparties sur l'année, à votre rythme.
+
+L'article R. 512-13-1, II du Code des assurances prévoit que la formation ou le développement professionnels continus peuvent être dispensés en présentiel **ou à distance**, et organisés en une ou plusieurs séquences, consécutives ou non.
 
 Le distanciel n'est donc pas une tolérance : il est prévu par le texte, au même rang que le présentiel.
-
-**Côté IOBSP**, l'article R. 519-11-3 n'impose pas de modalité pédagogique particulière. Il exige une formation d'une durée suffisante, adaptée aux activités exercées. Le silence du texte sur la modalité n'interdit pas le distanciel.
-
-## En pratique
 
 **Le fractionnement est admis.** Le texte DDA autorise expressément des séquences non consécutives. Rien n'impose de bloquer une journée entière : les heures peuvent être réparties sur l'année.
 
@@ -29,7 +31,7 @@ Le distanciel n'est donc pas une tolérance : il est prévu par le texte, au mê
 
 **Le contrôle des compétences côté IOBSP.** L'article R. 519-12, II prévoit que les compétences acquises et mises à jour font l'objet d'un contrôle à l'issue de la formation, selon des modalités définies par arrêté. Lorsque ce contrôle prend la forme d'un questionnaire à choix multiple ou de questions à réponses courtes, un seuil de réussite de 70 % a été retenu par les textes d'application.
 
-## Le distanciel au sens du droit de la formation
+## Que faut-il pouvoir prouver en cas de contrôle ?
 
 Au-delà du droit sectoriel, une action de formation suivie en tout ou partie à distance relève aussi de l'article **D. 6313-3-1 du Code du travail**, qui exige la réunion de trois éléments :
 
@@ -40,6 +42,10 @@ Au-delà du droit sectoriel, une action de formation suivie en tout ou partie à
 Ce renvoi n'est pas théorique : l'article **R. 513-9 du Code des assurances** charge l'association professionnelle agréée de vérifier que les formations de R. 512-13-1 sont dispensées dans le cadre d'offres internes ou externes portant sur des actions de formation au sens de l'article L. 6313-1 du Code du travail, et adaptées à la nature des produits distribués, aux modes de distribution et aux fonctions exercées. Le droit de la formation est donc explicitement intégré au contrôle sectoriel.
 
 C'est le socle qu'un organisme de formation déclaré doit pouvoir démontrer, indépendamment du régime IAS ou IOBSP. Les deux corps de règles se cumulent : le droit sectoriel dit que le distanciel est admis, le droit de la formation dit à quelles conditions il constitue une action de formation.
+
+## Et pour les IOBSP ?
+
+L'article R. 519-11-3 du Code monétaire et financier exige une formation continue « d'une durée suffisante adaptée à leurs activités » et ne prescrit aucune modalité de dispense : il n'impose pas de présentiel. Les 7 heures annuelles ne visent que le crédit immobilier.
 
 ## Ce que ça ne couvre pas
 
@@ -52,6 +58,14 @@ C'est le socle qu'un organisme de formation déclaré doit pouvoir démontrer, i
 ## Point de vigilance
 
 L'ouverture du texte au distanciel ne signifie pas que toute modalité à distance se vaut. La question déterminante n'est pas « présentiel ou distanciel » mais « la durée suivie est-elle démontrable, et le contenu est-il adapté à l'activité réellement exercée ». Un dispositif à distance solide sur ces deux points est mieux placé qu'un présentiel mal tracé.
+
+## Questions fréquentes
+
+**La DDA 15 h 100 % à distance, c'est possible ?** Oui. L'article R. 512-13-1, II du Code des assurances autorise une formation dispensée en présentiel ou à distance, en une ou plusieurs séquences.
+
+**Une formation en audio compte-t-elle pour les 15 heures DDA ?** Oui, si la durée suivie est démontrable, si le contenu correspond aux compétences de l'activité exercée et si une attestation est délivrée. Le texte n'impose aucun format. Voir : [Formation audio conforme](/ressources/formation-audio-conforme)
+
+**Faut-il garder une preuve de la formation suivie à distance ?** Oui. L'intermédiaire doit pouvoir produire la liste des formations suivies et, pour chacune, l'attestation correspondante (R. 512-13-1, II du Code des assurances).
 
 ## Base juridique
 
@@ -92,7 +106,7 @@ Le volet DDA n'est pas concerné.
 
 ## Dernière vérification
 
-**1er septembre 2026.**
+**1er décembre 2026, Mathieu Bourdieu.** R. 512-13-1 du Code des assurances relu sur Légifrance (en vigueur depuis le 23/02/2019, inchangé) ; R. 519-11-3 du Code monétaire et financier relu (en vigueur depuis le 18/06/2022, inchangé).
 
 ---
 

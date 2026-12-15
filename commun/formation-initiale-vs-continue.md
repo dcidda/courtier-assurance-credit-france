@@ -2,7 +2,7 @@
 canonical: https://dcidda.fr/ressources/formation-initiale-vs-continue
 question: "Une formation initiale IAS ou IOBSP remplace-t-elle la formation continue de l'année ?"
 statut: IAS, IOBSP
-derniere_verification: 2026-09-08
+derniere_verification: 2026-12-14
 ---
 
 # Formation initiale et formation continue : deux obligations distinctes
@@ -27,6 +27,7 @@ L'ACPR donne deux exemples utiles : un alternant ne doit pas ajouter, sur la mê
 - Un diplôme ou une expérience professionnelle peut justifier une capacité initiale lorsque le texte le permet, mais ne constitue pas une action annuelle d'actualisation.
 - Les règles particulières des alternants et les périodes sous supervision doivent être examinées séparément dans chaque régime.
 - Le financement administratif d'une action ne détermine pas son éligibilité à une obligation sectorielle.
+- **L'année d'obtention de la capacité.** R. 512-13-1 ne prévoit aucune exception pour l'année d'entrée. L'ACPR précise seulement qu'un alternant n'ajoute pas d'heures de formation continue sur la même période que celle où il acquiert sa capacité, et que l'ancienneté ne dispense pas de formation continue. Voir [Première année d'immatriculation et formation continue DDA](/ressources/premiere-annee-formation-continue-dda).
 
 ## Base juridique
 
@@ -46,7 +47,7 @@ L'ACPR donne deux exemples utiles : un alternant ne doit pas ajouter, sur la mê
 
 ## Dernière vérification
 
-**8 septembre 2026.** Textes Légifrance et publication ACPR relus (« ne se recoupent pas » et les deux exemples y sont textuels). Responsabilité éditoriale : Mathieu Bourdieu.
+**14 décembre 2026.** Renvoi ajouté vers la fiche première année. Publication ACPR de février 2019 relue (« ne se recoupent pas » et les deux exemples y sont textuels). Responsabilité éditoriale : Mathieu Bourdieu.
 
 ---
 

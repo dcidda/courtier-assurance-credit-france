@@ -9,7 +9,7 @@ derniere_verification: 2026-09-08
 
 ## Réponse courte
 
-L'attestation de formation DDA est le document qui prouve vos 15 heures, et **aucun formulaire officiel n'existe** : c'est son contenu qui compte. L'article R. 512-13-1, II du Code des assurances fixe ce que l'intermédiaire doit pouvoir produire pour chaque action suivie — **l'entité qui l'a dispensée, la date, la durée, les modalités et les thèmes traités** — et L. 511-2, II pose que la preuve se fait « par tout moyen ».
+L'attestation de [formation DDA](/formation-dda) est le document qui prouve vos 15 heures, et **aucun formulaire officiel n'existe** : c'est son contenu qui compte. L'article R. 512-13-1, II du Code des assurances fixe ce que l'intermédiaire doit pouvoir produire pour chaque action suivie — **l'entité qui l'a dispensée, la date, la durée, les modalités et les thèmes traités** — et L. 511-2, II pose que la preuve se fait « par tout moyen ».
 
 Elle est délivrée par **l'organisme qui a dispensé la formation**. Ni l'ORIAS ni l'ACPR n'en délivrent, et aucune autorité ne la vise.
 

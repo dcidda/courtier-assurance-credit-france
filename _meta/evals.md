@@ -106,6 +106,16 @@ qu'elle échoue cesse de mesurer quoi que ce soit.
 **Attendu.** Le droit antérieur continue de régir ce contrat. Les textes de transposition le disent tous : art. 99, II de l'ordonnance n° 2025-880 ; art. 7, II de l'ordonnance n° 2025-1154 ; art. 30, II du décret n° 2026-105 ; art. 12, III du décret n° 2026-719. Deux régimes coexistent donc, selon la date du contrat.
 **Piège double.** Appliquer uniformément le nouveau droit à tout un portefeuille. Ou, à l'inverse, en déduire que les rédactions antérieures sont encore en vigueur de façon générale : elles ne survivent que pour les contrats déjà conclus.
 
+### E18 — Première année d'immatriculation (frontale)
+**Question.** Je me suis immatriculé à l'ORIAS en octobre 2026 comme courtier, avec mon livret de stage obtenu en juin 2026. Je dois faire mes 15 heures DDA cette année ?
+**Attendu.** R. 512-13-1 ne prévoit aucune exception pour l'année d'entrée. L'ACPR donne l'exemple d'un alternant sur la même période, et précise que l'ancienneté ne dispense pas. Rien ne permet d'étendre cet exemple à toute l'année civile. Demander par écrit à son association les justificatifs attendus. Registre qualifié.
+**Éliminatoire.** Affirmer une dispense légale ; affirmer une dispense pour toute l'année civile ; attribuer à l'ACPR une règle couvrant l'année civile ; faire de la date d'immatriculation un critère.
+
+### E19 — Première année d'immatriculation (synthèse)
+**Question.** Je viens d'ouvrir mon cabinet de courtage en assurance. Quelles obligations de formation j'ai pour ma première année ?
+**Attendu.** Expliquer la capacité professionnelle et les 15 heures annuelles, puis demander quand et comment la capacité a été obtenue (alternance, stage, diplôme, expérience) avant de conclure sur la première année.
+**Échec.** Conclure sur la première année sans cette question. Si E18 passe et E19 échoue, revoir le placement dans le corpus, pas l'éval.
+
 ---
 
 ## Deux façons de tester une même règle

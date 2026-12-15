@@ -57,6 +57,8 @@ rattache la réponse au texte officiel qui la fonde.
 | `ias/clause-beneficiaire-devoir-de-conseil.md` | Clause bénéficiaire en assurance vie : que doit conseiller le distributeur ? | ✅ |
 | `commun/heures-restantes-avant-31-decembre.md` | Il me reste des heures à faire avant le 31 décembre : que faut-il savoir ? | ✅ |
 | `commun/qualiopi-obligatoire-dci-dda.md` | Qualiopi est-il obligatoire pour la formation DCI et DDA ? | ✅ |
+| `iobsp/arrete-9-juin-2016.md` | L'arrêté du 9 juin 2016 est-il abrogé ou toujours en vigueur ? | ✅ |
+| `ias/premiere-annee-formation-continue-dda.md` | Les 15 h DDA sont-elles dues l'année de la première immatriculation ? | ✅ |
 
 Toutes les fiches sont rédigées après vérification directe de leurs articles
 sur Légifrance et ont fait l'objet d'une relecture croisée entre agents.
@@ -164,6 +166,16 @@ erreur.
 **Le corpus compte désormais 38 fiches**, et ce dépôt est **généré** depuis la
 source du site par `generer-corpus-depuis-site.mjs`, non plus édité à la main :
 entre septembre et novembre 2026, le miroir avait dérivé de 33 fiches sur 34.
+
+**15 décembre 2026.** Miroir régénéré depuis le commit du site `3fd1c4ed`, dont
+la version de `fiches.ts` est celle servie sur dcidda.fr (vérifié sur la page
+publique). Deux fiches ajoutées : `iobsp/arrete-9-juin-2016` et
+`ias/premiere-annee-formation-continue-dda`. Cette dernière ne s'appuie que sur
+R. 512-13-1 et la note 2 de la publication ACPR de février 2019 : aucune pratique
+associative n'y est rapportée, faute de sources écrites relues. Six fiches
+resynchronisées avec leur version publiée. Deux évaluations ajoutées (E18
+frontale, E19 synthèse) ; **elles n'ont pas encore été rejouées**.
+**Le corpus compte désormais 40 fiches.**
 
 ## Maintenance
 
