@@ -20,14 +20,14 @@ rattache la réponse au texte officiel qui la fonde.
 | Fiche | Question | État |
 |---|---|---|
 | `commun/quelle-obligation-me-concerne.md` | Quelle obligation me concerne selon mon immatriculation ? | ✅ |
-| `iobsp/formation-continue-7h.md` | Combien d'heures pour un IOBSP ? | ✅ |
-| `ias/formation-continue-15h.md` | Combien d'heures DDA pour un IAS ? | ✅ |
+| `iobsp/formation-continue-iobsp-7h.md` | Combien d'heures pour un IOBSP ? | ✅ |
+| `ias/formation-continue-dda-15h.md` | Combien d'heures DDA pour un IAS ? | ✅ |
 | `commun/formation-a-distance.md` | Peut-on valider ses heures à distance ? | ✅ |
 | `commun/formations-eligibles.md` | Quelles formations comptent ? | ✅ |
 | `iobsp/categories-iobsp.md` | COBSP, MOBSP, MIOBSP, MOBSPL | ✅ |
 | `ias/categories-ias.md` | COA, AGA, MIA, MA | ✅ |
 | `iobsp/capacite-professionnelle.md` | Niveaux I, II, III | ✅ |
-| `ias/mandataire-mia.md` | Un MIA est-il soumis aux 15 h ? | ✅ |
+| `ias/mandataire-mia-15h.md` | Un MIA est-il soumis aux 15 h ? | ✅ |
 | `iobsp/obligation-sans-credit-immobilier.md` | IOBSP sans crédit immo : quelle durée ? | ✅ |
 | `commun/double-statut-ias-iobsp.md` | Double statut : cumul des obligations ? | ✅ |
 | `iobsp/reforme-20-novembre-2026.md` | Ce qui change au 20/11/2026 | ✅ |
@@ -42,12 +42,12 @@ rattache la réponse au texte officiel qui la fonde.
 | `ias/iata-exemption.md` | Un IATA est-il dispensé des 15 h ? | ✅ |
 | `ias/indicateur-affaires.md` | Un indicateur d'affaires doit-il s'immatriculer ? | ✅ |
 | `ias/gestion-sinistres-fonctions-support.md` | Sinistres et back-office : dans ou hors des 15 h ? | ✅ |
-| `iobsp/programme-formation-continue.md` | Quel programme pour la formation continue IOBSP ? | ✅ |
-| `iobsp/salaries-concernes-formation-continue.md` | Quels salariés d'un IOBSP sont concernés ? | ✅ |
-| `commun/qcm-evaluation-obligatoire.md` | Un QCM final est-il obligatoire ? | ✅ |
+| `iobsp/programme-formation-iobsp.md` | Quel programme pour la formation continue IOBSP ? | ✅ |
+| `iobsp/salaries-iobsp-formation.md` | Quels salariés d'un IOBSP sont concernés ? | ✅ |
+| `commun/qcm-evaluation.md` | Un QCM final est-il obligatoire ? | ✅ |
 | `commun/formation-audio-conforme.md` | Une formation audio peut-elle compter ? | ✅ |
-| `commun/formation-initiale-vs-formation-continue.md` | L'initiale remplace-t-elle la continue ? | ✅ |
-| `commun/obligation-individuelle-non-mutualisable.md` | Les heures se mutualisent-elles ? | ✅ |
+| `commun/formation-initiale-vs-continue.md` | L'initiale remplace-t-elle la continue ? | ✅ |
+| `commun/obligation-individuelle.md` | Les heures se mutualisent-elles ? | ✅ |
 | `commun/immatriculation-initiale-orias.md` | Comment s'immatriculer à l'ORIAS ? | ✅ |
 | `commun/renouvellement-annuel-orias.md` | Quand et comment renouveler l'ORIAS ? | ✅ |
 | `commun/association-professionnelle-agreee.md` | Qui doit adhérer à une association agréée ? | ✅ |

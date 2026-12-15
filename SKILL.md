@@ -202,9 +202,9 @@ double statut.
 
 | Situation | Régime | Fiche |
 |---|---|---|
-| IAS seul (COA, AGA, MIA, MA, EII) | 15 h/an, R. 512-13-1 I C. assurances | `ias/formation-continue-15h.md` |
-| IOBSP avec activité crédit immobilier | 7 h/an, Code de la consommation | `iobsp/formation-continue-7h.md` |
-| IOBSP sans crédit immobilier | Durée suffisante, R. 519-11-3 CMF, sans volume chiffré | `iobsp/formation-continue-7h.md` |
+| IAS seul (COA, AGA, MIA, MA, EII) | 15 h/an, R. 512-13-1 I C. assurances | `ias/formation-continue-dda-15h.md` |
+| IOBSP avec activité crédit immobilier | 7 h/an, Code de la consommation | `iobsp/formation-continue-iobsp-7h.md` |
+| IOBSP sans crédit immobilier | Durée suffisante, R. 519-11-3 CMF, sans volume chiffré | `iobsp/formation-continue-iobsp-7h.md` |
 | IAS **et** IOBSP | Deux régimes distincts, chacun à satisfaire | les deux fiches |
 
 Le cas du double statut est le plus fréquent en pratique et le plus mal traité.
